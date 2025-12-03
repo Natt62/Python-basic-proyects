@@ -1,0 +1,1 @@
+Those are two small proyects I made when I started learning Python (by that time they were my biggest achievements and I felt like coding the new biggest program). I'm currently working on bigger projects.
